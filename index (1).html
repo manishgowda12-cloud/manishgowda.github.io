@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio | Your Name</title>
+  <style>
+    :root { --bg:#0b1220; --panel:#121d31; --text:#eef4ff; --muted:#aab8cf; --accent:#63e6be; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { font-family:Arial, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    header { position:sticky; top:0; z-index:5; background:#0b1220ed; border-bottom:1px solid #26344c; }
+    nav { max-width:1000px; margin:auto; padding:16px 22px; display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+    .logo { color:var(--accent); font-weight:700; letter-spacing:.5px; }
+    nav a { color:var(--muted); text-decoration:none; margin-left:16px; font-size:.95rem; }
+    nav a:hover { color:var(--accent); }
+    main { max-width:1000px; margin:auto; padding:0 22px; }
+    section { padding:72px 0; }
+    .hero { min-height:75vh; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; }
+    .eyebrow { color:var(--accent); font-weight:bold; margin-bottom:12px; }
+    h1 { font-size:clamp(2.4rem,7vw,4.7rem); line-height:1.08; margin-bottom:18px; }
+    h2 { font-size:2rem; margin-bottom:20px; }
+    p { color:var(--muted); max-width:720px; }
+    .buttons { display:flex; gap:12px; flex-wrap:wrap; margin-top:26px; }
+    .btn { display:inline-block; padding:11px 18px; border-radius:9px; text-decoration:none; font-weight:bold; border:1px solid var(--accent); color:var(--accent); }
+    .btn.primary { background:var(--accent); color:#07131a; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
+    .card { background:var(--panel); border:1px solid #26344c; border-radius:14px; padding:22px; }
+    .card h3 { margin-bottom:8px; }
+    .card p { font-size:.96rem; }
+    .tags { display:flex; flex-wrap:wrap; gap:9px; margin-top:14px; }
+    .tag { color:var(--accent); background:#17312f; border-radius:999px; padding:5px 10px; font-size:.85rem; }
+    .contact a { color:var(--accent); }
+    footer { text-align:center; border-top:1px solid #26344c; padding:24px; color:var(--muted); font-size:.9rem; }
+    @media (max-width:560px) { nav { justify-content:center; } nav a { margin:0 7px; } section { padding:54px 0; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">MY PORTFOLIO</div>
+      <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="eyebrow">HELLO, WORLD!</div>
+      <h1>I'm Your Name.<br><span style="color:var(--accent)">MCA Student</span></h1>
+      <p>Welcome to my personal portfolio. I am a student interested in software development, technology, and building useful applications.</p>
+      <div class="buttons">
+        <a class="btn primary" href="#projects">View My Work</a>
+        <a class="btn" href="#contact">Contact Me</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am currently pursuing my Master of Computer Applications. I enjoy learning programming, solving problems, and developing projects that improve my technical skills. This website introduces my background, skills, and work.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="grid">
+        <article class="card"><h3>Programming</h3><p>Java, Python, and basic problem-solving.</p></article>
+        <article class="card"><h3>Web Development</h3><p>HTML, CSS, and responsive page design.</p></article>
+        <article class="card"><h3>Tools</h3><p>GitHub, VS Code, and basic version control.</p></article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Crypto Safe Data Sharing</h3>
+          <p>A Java project exploring secure sharing of data using cryptographic concepts.</p>
+          <div class="tags"><span class="tag">Java</span><span class="tag">Security</span></div>
+        </article>
+        <article class="card">
+          <h3>Question Paper Generator</h3>
+          <p>A simple application that helps generate question papers from a collection of questions.</p>
+          <div class="tags"><span class="tag">Java</span><span class="tag">Application</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>I'm happy to connect and discuss learning, projects, and opportunities.</p>
+      <p style="margin-top:12px">Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+      <p>GitHub: <a href="https://github.com/your-username">github.com/your-username</a></p>
+    </section>
+  </main>
+
+  <footer>© 2026 Your Name · Personal Portfolio</footer>
+</body>
+</html>
